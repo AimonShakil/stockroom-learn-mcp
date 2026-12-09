@@ -1,0 +1,13 @@
+# Keep LF line endings in the working tree on every OS, so checkouts made
+# from Windows tools (such as GitHub Desktop) and WSL don't show every line
+# of every file as changed.
+* text=auto eol=lf
+
+# Binary files: never convert or diff them as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
