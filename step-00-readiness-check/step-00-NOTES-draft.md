@@ -24,6 +24,13 @@
 | 6. Keeping secrets safe | Yes | _(already knew it, or read 14.7, F0, F1, 17.8, F6?)_ |
 | 7. Working with Claude in a Claude project | Yes | Project set up with fork, clone and never-commit rule; skill started from Claude Code in WSL |
 
+Check 1
+Chwck 2
+Check 3
+Check 4
+Check 5
+Check 6
+Check 7 
 ## Reflection (write these yourself)
 
 - **Learned:**
