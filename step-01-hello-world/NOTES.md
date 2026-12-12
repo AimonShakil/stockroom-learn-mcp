@@ -50,6 +50,6 @@ Practice: _(my answers, written before opening the answers)_
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned:1. I learned how to build and deploy a remote MCP server on Cloudflare Workers, keeping request handlers stateless while isolating McpServer instances per request to prevent concurrency bugs and sync tools across web and mobile.
+- What was hard, and how I got past it: 2.  Untangling subtle infrastructure and runtime traps—like UTC vs. PKT compatibilityDate rules, why claude.ai needs a public HTTPS URL instead of localhost, and how module-level variables cause race conditions—until the whole architecture clicked.
+- What I will learn next on my own: 1. Next, I will write concurrency-aware integration tests to catch shared-state regressions early and explore adding authentication or persistent storage to my MCP tools.
