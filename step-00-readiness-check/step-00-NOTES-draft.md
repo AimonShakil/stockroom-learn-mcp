@@ -33,6 +33,6 @@ Check 6
 Check 7 
 ## Reflection (write these yourself)
 
-- **Learned:**
-- **Hard:**
-- **Next on my own:**
+- **Learned:** I have learned to read typescript, call Api's and terminal commands. 
+- **Hard:** Yes terminal Commnads and typescript was difficult 
+- **Next on my own:** I will start next step to get more calrity how all works
