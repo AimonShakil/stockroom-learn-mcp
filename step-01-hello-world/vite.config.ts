@@ -3,7 +3,8 @@ import { defineConfig } from "vite-plus";
 
 export default defineConfig({
 	plugins: [cloudflare()],
-	fmt: { useTabs: true },
+	// The bootcamp owns README.md, so the formatter must never rewrite it.
+	fmt: { useTabs: true, ignorePatterns: ["README.md"] },
 	lint: {
 		options: { typeAware: true, typeCheck: true },
 	},
